@@ -1,11 +1,11 @@
 name: Chahal PG Automation
 on:
  schedule:
-   - cron: '0 8 * * *'
+  - cron: '0 8 * * *'
  workflow_dispatch:
 jobs:
-  run-script:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Trigger Google Apps Script
-        run: curl -fsSL "https://script.google.com/macros/s/AKfycbzswU-H2UAsgKPpdEMtAba8emRE9ZENG9BxFggXUf4/dev"
+ run-script:
+  runs-on: ubuntu-latest
+  steps:
+  - name: Trigger Google Apps Script
+    run: curl -fsSL "https://script.google.com/macros/s/AKfycbzswU-H2UAsgKPpdEMtAba8emRE9ZENG9BxFggXUf4/dev"

@@ -1,5 +1,4 @@
 name: Chahal PG Automation
-
 on:
   schedule:
     - cron: '0 8 * * *'

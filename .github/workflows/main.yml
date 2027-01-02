@@ -7,5 +7,5 @@ jobs:
       run-script:
                   runs-on: ubuntu-latest
                   steps:
-- name: Trigger Google Apps Script
-run: curl -sL "https://script.google.com/macros/s/AKfycbzswU-H2UAsgKPpdEMtAba8emRE9ZENG9BxFggXUf4/dev"
+                         - name: Trigger Google Apps Script
+                           run: curl -sL "https://script.google.com/macros/s/AKfycbzswU-H2UAsgKPpdEMtAba8emRE9ZENG9BxFggXUf4/dev"
